@@ -1,6 +1,6 @@
 # Git and GitHub
 
-[![Getting Started - About Version Control](https://shields.io)](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
+[![Getting Started - About Version Control](https://git-scm.com)](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
 
 ## 1. Check Git Version
 

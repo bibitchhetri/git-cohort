@@ -1,6 +1,6 @@
 # Git and GitHub
 
-[![Getting Started - About Version Control](https://git-scm.com)](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
+[![Git Logo](https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png)](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
 
 ## 1. Check Git Version
 

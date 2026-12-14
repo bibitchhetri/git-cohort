@@ -137,7 +137,7 @@ The .git directory is created when we initialize a Git repository.
 - It contains repository configurations, commit history, branches, and other Git-related data.
 
 ## 9. Git Architecture
-[![Git & Github Architecture](https://lh7-us.googleusercontent.com/MpGL9X8VgKi1o96riAwbN_4rYwaNyNQboqrd_uBCWW80SfTtstfCybDq7UZ2R4IBZ36BXsXBX8P86ntHdbhBIpU3P5WWfZxTOsAuAv7e2eThReHH2Mj-A7naNL4IZDAtI0C4NC6YL2zht8fMLs2W6aw)](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
+[![Git & Github Architecture](https://lh7-us.googleusercontent.com/MpGL9X8VgKi1o96riAwbN_4rYwaNyNQboqrd_uBCWW80SfTtstfCybDq7UZ2R4IBZ36BXsXBX8P86ntHdbhBIpU3P5WWfZxTOsAuAv7e2eThReHH2Mj-A7naNL4IZDAtI0C4NC6YL2zht8fMLs2W6aw)](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)
 
 ## 10. git status
 

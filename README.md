@@ -287,6 +287,9 @@ Note: We generally need to set the upstream branch only when pushing a local bra
 
 ## 17. Git Branching
 
+
+![Git Branching Workflow Diagram](./resources/img/git-branching.png)
+
 If we have to add new feature to our existing codebase, we don't don't add new features to the **main** branch itself, rather we create a feature branch for that particular feature.
 
   - To list the available branches
